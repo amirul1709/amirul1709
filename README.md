@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Amirul Hossain 👋
 
-<!--
-**amirul1709/amirul1709** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate (Minor in Economics) from the University of Alberta, based in Edmonton, AB
 
-Here are some ideas to get you started:
+- 💻 Working with TypeScript, JavaScript (React, Node.js/Express), Python, SQL
+- ⚙️ Comfortable across IT/systems tooling too — Azure AD / Entra ID, Microsoft Intune, Microsoft 365, Active Directory
+- 📚 Currently leveling up on advanced React concepts and Next.js
+- 🤝 Open to collaborating on projects, and open to internships and full-time opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Let's connect
+
+📧 <amirul1709@hotmail.com>
+🔗 [LinkedIn](https://www.linkedin.com/in/amirul-hossain)
+📍 Dhaka, Bangladesh
