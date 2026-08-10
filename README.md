@@ -1,6 +1,6 @@
 # Hi, I'm Amirul Hossain 👋
 
-Computer Science graduate (Minor in Economics) from the University of Alberta, based in Edmonton, AB
+Computer Science graduate from the University of Alberta.
 
 - 💻 Working with TypeScript, JavaScript (React, Node.js/Express), Python, SQL
 - ⚙️ Comfortable across IT/systems tooling too — Azure AD / Entra ID, Microsoft Intune, Microsoft 365, Active Directory
